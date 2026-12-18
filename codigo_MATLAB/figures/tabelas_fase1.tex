@@ -1,0 +1,128 @@
+
+% ---- Cenario 1a (16x16, Nr=1) ----
+\begin{tabular}{llccc}\hline
+Técnica & Mod. & $E_b/N_0$ p/ BER=$10^{-2}$ & p/ BER=$10^{-3}$ & BER @ 20 dB \\\hline
+ZF & QPSK & 14.7 & 24.7 & 3.22e-03 \\
+SVD & QPSK & 14.1 & 24.0 & 2.70e-03 \\
+MMSE & QPSK & 1.0 & 8.3 & 4.30e-05 \\
+ZF & 16QAM & 17.4 & 26.4 & 5.28e-03 \\
+SVD & 16QAM & 16.9 & 26.7 & 4.05e-03 \\
+MMSE & 16QAM & 11.2 & 20.2 & 1.07e-03 \\
+\hline\end{tabular}
+
+\begin{tabular}{llcccccc}\hline
+Técnica & Mod. & EVM@10dB & EVM@20dB & $P_{ok}$@10dB & $P_{ok}$@20dB & limiar & $E_b/N_0$ p/ EVM$\leq$limiar \\\hline
+ZF & QPSK & 44.06\% & 13.77\% & 7.3\% & 82.9\% & 17.5\% & 17.9 \\
+SVD & QPSK & 43.34\% & 13.41\% & 5.7\% & 84.4\% & 17.5\% & 18.0 \\
+MMSE & QPSK & 22.74\% & 10.40\% & 17.5\% & 92.0\% & 17.5\% & 13.7 \\
+ZF & 16QAM & 34.93\% & 9.47\% & 4.0\% & 84.0\% & 12.5\% & 18.1 \\
+SVD & 16QAM & 34.82\% & 9.36\% & 5.0\% & 83.7\% & 12.5\% & 17.7 \\
+MMSE & 16QAM & 18.99\% & 7.99\% & 10.9\% & 87.0\% & 12.5\% & 14.9 \\
+\hline\end{tabular}
+
+\begin{tabular}{lccc}\hline
+Esquema & 0 dB & 10 dB & 20 dB \\\hline
+ZF (potencia igual) & 17.0 $\pm$ 1.3 & 53.4 $\pm$ 2.8 & 102.4 $\pm$ 3.6 \\
+ZF + water-filling & 22.1 & 59.4 & 108.5 \\
+SVD (potencia igual) & 20.9 $\pm$ 1.3 & 59.1 $\pm$ 2.6 & 108.5 $\pm$ 3.3 \\
+SVD + water-filling & 22.1 & 59.4 & 108.5 \\
+MMSE (potencia igual) & 43.1 $\pm$ 0.3 & 70.8 $\pm$ 0.9 & 108.0 $\pm$ 2.4 \\
+Limite cooperativo (SVD de H) & 66.4 & 113.1 & 164.3 \\
+\hline\end{tabular}
+
+
+% ---- Cenario 1b (16x16, Nr=8) ----
+\begin{tabular}{llccc}\hline
+Técnica & Mod. & $E_b/N_0$ p/ BER=$10^{-2}$ & p/ BER=$10^{-3}$ & BER @ 20 dB \\\hline
+ZF & QPSK & 14.7 & 24.7 & 3.22e-03 \\
+SVD & QPSK & 12.9 & 23.7 & 2.58e-03 \\
+MMSE & QPSK & 1.0 & 8.3 & 4.30e-05 \\
+ZF & 16QAM & 17.4 & 26.4 & 5.28e-03 \\
+SVD & 16QAM & 15.9 & 27.5 & 4.58e-03 \\
+MMSE & 16QAM & 11.2 & 20.2 & 1.07e-03 \\
+\hline\end{tabular}
+
+\begin{tabular}{llcccccc}\hline
+Técnica & Mod. & EVM@10dB & EVM@20dB & $P_{ok}$@10dB & $P_{ok}$@20dB & limiar & $E_b/N_0$ p/ EVM$\leq$limiar \\\hline
+ZF & QPSK & 44.06\% & 13.77\% & 7.3\% & 82.9\% & 17.5\% & 17.9 \\
+SVD & QPSK & 43.28\% & 12.95\% & 13.3\% & 84.8\% & 17.5\% & 17.3 \\
+MMSE & QPSK & 22.74\% & 10.40\% & 17.5\% & 92.0\% & 17.5\% & 13.7 \\
+ZF & 16QAM & 34.93\% & 9.47\% & 4.0\% & 84.0\% & 12.5\% & 18.1 \\
+SVD & 16QAM & 33.92\% & 9.38\% & 18.5\% & 84.4\% & 12.5\% & 17.7 \\
+MMSE & 16QAM & 18.99\% & 7.99\% & 10.9\% & 87.0\% & 12.5\% & 14.9 \\
+\hline\end{tabular}
+
+\begin{tabular}{lccc}\hline
+Esquema & 0 dB & 10 dB & 20 dB \\\hline
+ZF (potencia igual) & 17.0 $\pm$ 1.3 & 53.4 $\pm$ 2.8 & 102.4 $\pm$ 3.6 \\
+ZF + water-filling & 22.1 & 59.4 & 108.5 \\
+SVD (potencia igual) & 51.7 $\pm$ 0.3 & 97.7 $\pm$ 0.5 & 148.8 $\pm$ 0.7 \\
+SVD + water-filling & 53.8 & 98.3 & 148.9 \\
+MMSE (potencia igual) & 43.1 $\pm$ 0.3 & 70.8 $\pm$ 0.9 & 108.0 $\pm$ 2.4 \\
+Limite cooperativo (SVD de H) & 66.4 & 113.1 & 164.3 \\
+\hline\end{tabular}
+
+
+% ---- Cenario 2a (512x512, Nr=1) ----
+\begin{tabular}{llccc}\hline
+Técnica & Mod. & $E_b/N_0$ p/ BER=$10^{-2}$ & p/ BER=$10^{-3}$ & BER @ 20 dB \\\hline
+ZF & QPSK & 13.9 & 23.8 & 2.37e-03 \\
+SVD & QPSK & 13.8 & 23.8 & 2.38e-03 \\
+MMSE & QPSK & <=-10 & -10.0 & <5.9e-07 \\
+ZF & 16QAM & 16.8 & 27.0 & 4.78e-03 \\
+SVD & 16QAM & 16.7 & 26.9 & 4.74e-03 \\
+MMSE & 16QAM & -5.2 & 0.4 & <2.9e-07 \\
+\hline\end{tabular}
+
+\begin{tabular}{llcccccc}\hline
+Técnica & Mod. & EVM@10dB & EVM@20dB & $P_{ok}$@10dB & $P_{ok}$@20dB & limiar & $E_b/N_0$ p/ EVM$\leq$limiar \\\hline
+ZF & QPSK & 42.65\% & 13.49\% & 3.6\% & 83.8\% & 17.5\% & 17.8 \\
+SVD & QPSK & 42.68\% & 13.49\% & 3.7\% & 83.7\% & 17.5\% & 17.8 \\
+MMSE & QPSK & 9.89\% & 5.44\% & 100.0\% & 100.0\% & 17.5\% & 0.3 \\
+ZF & 16QAM & 30.48\% & 9.64\% & 4.3\% & 84.5\% & 12.5\% & 17.8 \\
+SVD & 16QAM & 30.50\% & 9.64\% & 4.3\% & 84.5\% & 12.5\% & 17.8 \\
+MMSE & 16QAM & 8.28\% & 4.52\% & 99.5\% & 100.0\% & 12.5\% & 3.1 \\
+\hline\end{tabular}
+
+\begin{tabular}{lccc}\hline
+Esquema & 0 dB & 10 dB & 20 dB \\\hline
+ZF (potencia igual) & 580.7 $\pm$ 40.1 & 1802.2 $\pm$ 79.0 & 3406.1 $\pm$ 95.0 \\
+ZF + water-filling & 759.2 & 2003.2 & 3609.2 \\
+SVD (potencia igual) & 721.3 $\pm$ 38.7 & 1996.6 $\pm$ 71.4 & 3608.7 $\pm$ 85.2 \\
+SVD + water-filling & 759.2 & 2003.2 & 3609.2 \\
+MMSE (potencia igual) & 2579.9 $\pm$ 1.7 & 3438.0 $\pm$ 5.5 & 4339.0 $\pm$ 16.0 \\
+Limite cooperativo (SVD de H) & 4439.3 & 6100.9 & 7789.1 \\
+\hline\end{tabular}
+
+
+% ---- Cenario 2b (512x512, Nr=8) ----
+\begin{tabular}{llccc}\hline
+Técnica & Mod. & $E_b/N_0$ p/ BER=$10^{-2}$ & p/ BER=$10^{-3}$ & BER @ 20 dB \\\hline
+ZF & QPSK & 13.9 & 23.8 & 2.37e-03 \\
+SVD & QPSK & 12.8 & 23.7 & 2.37e-03 \\
+MMSE & QPSK & <=-10 & -10.0 & <5.9e-07 \\
+ZF & 16QAM & 16.8 & 27.0 & 4.78e-03 \\
+SVD & 16QAM & 15.5 & 26.6 & 4.28e-03 \\
+MMSE & 16QAM & -5.2 & 0.4 & <2.9e-07 \\
+\hline\end{tabular}
+
+\begin{tabular}{llcccccc}\hline
+Técnica & Mod. & EVM@10dB & EVM@20dB & $P_{ok}$@10dB & $P_{ok}$@20dB & limiar & $E_b/N_0$ p/ EVM$\leq$limiar \\\hline
+ZF & QPSK & 42.65\% & 13.49\% & 3.6\% & 83.8\% & 17.5\% & 17.8 \\
+SVD & QPSK & 42.64\% & 13.48\% & 3.9\% & 83.7\% & 17.5\% & 17.8 \\
+MMSE & QPSK & 9.89\% & 5.44\% & 100.0\% & 100.0\% & 17.5\% & 0.3 \\
+ZF & 16QAM & 30.48\% & 9.64\% & 4.3\% & 84.5\% & 12.5\% & 17.8 \\
+SVD & 16QAM & 30.46\% & 9.63\% & 4.6\% & 84.4\% & 12.5\% & 17.8 \\
+MMSE & 16QAM & 8.28\% & 4.52\% & 99.5\% & 100.0\% & 12.5\% & 3.1 \\
+\hline\end{tabular}
+
+\begin{tabular}{lccc}\hline
+Esquema & 0 dB & 10 dB & 20 dB \\\hline
+ZF (potencia igual) & 580.7 $\pm$ 40.1 & 1802.2 $\pm$ 79.0 & 3406.1 $\pm$ 95.0 \\
+ZF + water-filling & 759.2 & 2003.2 & 3609.2 \\
+SVD (potencia igual) & 1662.7 $\pm$ 10.2 & 3144.1 $\pm$ 15.9 & 4788.0 $\pm$ 19.6 \\
+SVD + water-filling & 1729.4 & 3161.8 & 4789.9 \\
+MMSE (potencia igual) & 2579.9 $\pm$ 1.7 & 3438.0 $\pm$ 5.5 & 4339.0 $\pm$ 16.0 \\
+Limite cooperativo (SVD de H) & 4439.3 & 6100.9 & 7789.1 \\
+\hline\end{tabular}
+
